@@ -1,0 +1,41 @@
+# Local data, cached features, results, and generated figures
+/inputs/
+/results/
+/reference_results/
+/figures/
+/outputs/
+/runs/
+/temp/
+
+# Local environments, third-party checkouts, and generated sites
+/.venv/
+/.idea/
+/.screenshots/
+/.trae-html-share-packages/
+/rPPG-Toolbox-main/
+/rppg-visual-report/
+__pycache__/
+*.py[cod]
+
+# Dataset archives, result tables, and model artifacts
+*.csv
+*.npz
+*.joblib
+*.pkl
+*.pickle
+*.parquet
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Local credentials and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Manifests tied to local-only data/provenance
+/SHA256.json
+/source_provenance.json

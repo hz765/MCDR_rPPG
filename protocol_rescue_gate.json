@@ -1,0 +1,7 @@
+{
+  "reason": "Permutation model reduces older bad5 but weakens some younger results. Preserve prior corrections and use symmetry only as a conservative rescue when the prior method retained original.",
+  "primary": "For a specific candidate proposed by the permutation-averaged model, all6 permutations must predict benefit>=1 and candidate error<original error. Change only if prior CRD unchanged. Then apply the source-only harmonic fallback already defined.",
+  "no_age_input": true,
+  "controls": "Permissive averaged rescue, unanimous rescue without harmonic branch, prior CRD plus harmonic alone.",
+  "evaluation": "Same55 development people and originalQd windows. Do not open old12 signals or claim fresh independent validation. Preserve all results."
+}

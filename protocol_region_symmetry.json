@@ -1,0 +1,11 @@
+{
+  "motivation": "Age60plus subgroup has low baseline error but only6 bad windows; prior CRD does not reduce their count and its MAE gain is concentrated. No wrinkle annotations exist.",
+  "hypothesis": "A correction model should respond to signal evidence rather than permanent ROI numbering. Permutation augmentation and group-averaged inference may reduce reliance on a particular anatomical slot when regional quality changes.",
+  "development": "Previous55 people only. Preserve previous12-person independent validation unchanged; do not re-use it to select this candidate.",
+  "experiment": "Same fixed5 person folds, same source features/candidates, targets, quotas and risk thresholds. Train all6 ROI permutations with sample weights divided by6; increase min_samples_leaf30 to180 to preserve roughly original sample support. Inference averages the two risk estimates across6 permutations before the unchanged decision.",
+  "controls": ["prior CRD identity", "prior-model permutation-average inference", "permutation-trained permutation-average inference", "source-only harmonic fallback when CRD retained original"],
+  "harmonic_fallback": "Unchanged original, reliable same-person same-state neighboring regional modes, >=half within6bpm of median with2 distinct supporting windows; alias h/2 or2h in42..180 and within6 of anchor; >=2 current nativeROI modes support alias within6. No age or reference input.",
+  "criteria": "Report age60plus,65plus,MCD under60,R10 separately, bad5 and person MAE, improved/worsened counts and drop-best2. Treat all as development evidence. No success if average gains alone mask extra large errors or broad degradation.",
+  "claim_boundary": "ROI relabeling and signal perturbation are not actual wrinkle validation. Need graded older facial videos under matched lighting for wrinkle-specific conclusions.",
+  "all_attempts_retained": true
+}
